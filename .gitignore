@@ -1,0 +1,11 @@
+# Generated CMake files and compiled output
+build/
+
+# macOS metadata
+.DS_Store
+
+# Debugger output
+*.dSYM/
+
+# Personal VS Code workspace configuration
+.vscode/
